@@ -22,7 +22,7 @@ class EmployeesManager:
                 print(emp)
 
     def delete_employees_with_age(self, age_from, age_to):
-        for emp in self.employees:
+        for emp in self.employees[:]:
             if age_from <= emp.age <= age_to:
                 print(f"\tDeleting employee {emp.name}")
                 self.employees.remove(emp)
